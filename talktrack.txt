@@ -1,0 +1,800 @@
+SLIDE 1
+THE AI ILLUSION
+...we are mistaking a feature for a revolution
+
+I'm very excited to address the topic
+of AI today.
+
+Some of you know this is one that I am deeply
+passionate about and so when RJ asked me to
+present on it, I was especially giddy.  
+
+...even more so than I usually am
+
+[PAUSE]
+
+
+I'm going to start with something slightly unpopular.
+ 
+AI is not a strategy.
+..neither is a chatbot.
+..neither is a copilot.
+..neither is an app.
+
+These things are useful.
+
+But they are not transformation.
+
+They are information.
+
+Execution is transformation.
+
+...here's what I mean.
+
+Rather than answering a question.
+Or summarizing a report.
+Or generating a chart.
+
+Execution is:
+ ..A forecasting solution that automatically adjusts inventory.
+ ..A fraud detection system that opens a case in Salesforce.
+ ..A churn model that triggers a retention campaign.
+ ..Or an AI agent writes back to an operational system — safely.
+
+Transformation happens when systems change behavior.
+Not when people see new information.
+
+Insight is observation.
+Execution is impact.
+
+_
+
+Now, if this is true…
+then we need to zoom out.
+
+Because we’re not talking about a model revolution.
+We’re talking about an infrastructure shift.
+
+SLIDE 2
+THE INFRASTRUCTURE SHIFT
+...generative AI is powerful - but it will plateau
+
+There’s a pattern in AI.
+
+Every major wave looks exponential at first.
+And then it bends.
+
+Yann LeCun — Chief AI Scientist at Meta, 
+one of the pioneers of deep learning 
+reminds us that what looks like infinite exponential growth
+is almost always a sigmoid curve.
+
+It accelerates.
+It peaks.
+It stabilizes.
+And then the next paradigm begins.
+
+Right now, generative AI feels exponential.
+
+But no physical system grows forever.
+
+There are always constraints:
+ -Compute.
+ -Energy.
+ -Latency.
+ -Governance.
+ -Human trust.
+
+Which means the next advantage won’t come from just scaling models.
+
+It will come from what sits around them.
+
+Now, here’s where this gets commercially interesting.
+
+SLIDE 3
+WHEN THE PIONEERS DISAGREE
+...model debates ≠ commercial strategy
+
+There is no agreement on what the final form of AI looks like.
+
+LeCun says today’s generative AI systems are not the end state.
+He argues we need ‘world models’ — systems that understand and plan, not just predict the next word.
+
+Andrej Karpathy — former Director of AI at Tesla —
+says we’re entering ‘Software 3.0.’:
+ -Programming in natural language.
+ -Code becoming ephemeral.
+ -LLMs acting as probabilistic engines.
+
+Dario Amodei — CEO of Anthropic
+frames it differently:
+
+He introduced AI Safety Levels.
+Like biosafety levels for AI systems.
+..as autonomy increases, governance thresholds increase.
+
+Three different leaders.
+Three different vantage points.
+
+But they all imply the same thing:
+ ..AI will be powerful.
+ ..it will be pervasive.
+
+and above all
+ ..AI will require control.
+
+So the safest commercial strategy is not betting on a single model.
+
+It’s owning the infrastructure around it.
+
+Models will change.
+Architecture compounds.
+That's where durable value lives.
+
+SLIDE 4
+I'VE SEEN THIS BEFORE
+...AI moves in cycles. The winners build infrastructure.
+
+I entered this space during the early AutoML,
+late Deep Learning wave.
+
+Back when predictive modeling felt like the breakthrough
+that would change everything.
+
+I watched enterprises rush in.
+I watched line items appear in budgets.
+I watched expectations skyrocket.
+
+And then…
+I watched the correction.
+
+Not because machine learning failed.
+But because expectations outpaced architecture.
+
+I had the privilege of working alongside Jeremy Achin
+Jeremy was CEO and founder of DataRobot
+and maybe the most intense person I've ever worked with.
+
+I watched Jeremy build DataRobot during the AutoML wave.
+The focus wasn’t bigger models.
+It was abstraction.
+
+Automating the ML lifecycle so enterprises could 
+deploy AI repeatedly, predictably, and at scale.
+
+That was infrastructure thinking.
+And it has always stayed with me how 
+ahead of the curve Jeremy was back then.
+
+AI doesn't move in straight lines.
+It moves in cycles.
+
+Every surge hits a sigmoid curve.
+Every wave eventually matures.
+
+And the companies who are most successful
+aren't the ones chasing the loudest model.
+They're the ones building infrastructure.
+
+If you've only known AI in the GenAI era, it feels permanent.
+If you've lived through cycles… you build differently.
+
+So let's talk about what actually lasts.
+
+SLIDE 5
+THE AI VALUE CONTINUUM
+...different types of ai solve different problems.
+...value increases as systems move closer to execution.
+
+But before we do, I want to get aligned on something.
+
+When customers say 'AI,' they usually mean one thing.
+
+But in reality, AI is not one thing.
+
+It's a spectrum of capabilities:
+ ..some forms of AI automate tasks.
+ ..some predict outcomes.
+ ..some generate language and explanations.
+ ..And some actually take action inside systems.
+
+At the end of the day, all of them create value.
+But they create different types of value.
+
+If we don't understand the differences,
+how can we guide the conversation intelligently?
+
+So, think of this slide as "Cassidy's AI 101".
+
+Four broad categories.
+Each building on the last.
+Each increasing the level of business impact.
+
+Automation:
+This is rules-based.
+If X happens, do Y.
+It reduces manual work.
+
+Traditional ML:
+This uses historical data and statistical models to predict what is likely to happen.
+Think linear algebra — but useful.
+Fraud risk. Churn probability. Forecasting.
+
+GenAI:
+This helps interpret and communicate.
+It summarizes, explains, drafts.
+
+Agentic AI:
+This is the ultimate. ..where systems don't just recommend — they execute.
+They call tools.
+They update systems.
+They operate inside workflows.
+
+All of these matter.
+Most companies use a mix of them.
+
+What changes though, across the continuum —
+is how close the system gets to the decision
+…and to the action.
+
+And the closer you move toward execution —
+the more governance, orchestration, and control start to matter.
+
+That's where architecture separates from feature hype.
+
+SLIDE 6
+THE ENTERPRISE AI ARCHITECTURE
+...real AI is layered, not singular
+
+Now, hopefully we all agree;
+AI poses little value as an isolated feature.
+Rather, there are multiple, interoperable layers that must work together to bring real value.
+
+Traditional ML predicts.
+Generative AI interprets.
+Agentic systems execute.
+
+And ultimately, we have to craft a symphony of intelligently designed architecture. 
+
+That does not mean we sell Domo as a monolith.
+
+[PAUSE]
+
+Across integrations, transformation, and viz —
+we sell composable, modular capabilities that fit into any environment.
+
+And when it comes to AI,
+The conversation should not start and stop at chat experiences. 
+Or model integrations. 
+Or app prototyping. 
+
+And if you are, you're missing the big picture. 
+
+We sell the requisite capabilities needed
+to make AI a durable operating layer in our customers' businesses. 
+
+SLIDE 7
+WHAT MOST AI ROADMAPS GET WRONG
+...chat is not a strategy
+
+And let's be honest, 
+similar to the deep learning and AutoML era when I spent most of
+my time educating people on what machine learning actually was 
+rather than deploying solutions. 
+
+Today, most AI roadmaps simply lack the context 
+and foresight needed to deploy future proof,
+durable AI systems:
+
+We typically see something like:
+ ..add chat.
+ ..pilot a model.
+ ..build a demo.
+
+But they often overlook:
+ -Who owns the AI decision when it goes wrong.
+ -How the data is prepared, transformed, and governed.
+ -How models get retrained.
+ -How usage is audited.
+ -How security signs off.
+ -How costs are controlled.
+
+A pilot proves possibility.
+It does not prove operability.
+
+And when it comes to enterprise buyers, 
+we might get their attention with art of the possible.
+
+We're not bringing deals in without operability and execution.
+
+When organizations hit that wall,
+they don't fail because the model wasn't smart enough.
+
+They fail because the system wasn't designed to carry load.
+It wasn't designed to perform in the wild.
+
+SLIDE 8
+WHY AI PILOTS DON'T SCALE
+...because execution lift is often underestimated up front
+
+Let’s talk about something practical.
+
+We do a lot of pilots.
+A lot of POCs.
+
+And that’s not a bad thing.
+
+Pilots are how you create momentum.
+They prove what’s possible.
+They unlock budget.
+They get executive attention.
+
+But a pilot proves possibility.
+It does not prove operability.
+
+That’s the gap.
+
+A typical pilot looks like this:
+
+Small dataset.
+Single workflow.
+Limited write access.
+Fixed budget.
+Friendly stakeholders.
+
+It works.
+It impresses.
+It creates excitement.
+
+Now compare that to the production systems.
+
+ -Cross-system integrations.
+ -Live production data.
+ -Security review.
+ -Audit involvement.
+ -Approval workflows.
+ -Cost accountability.
+ -Rollback requirements.
+
+The pilot lives in a sandbox.
+The enterprise lives in production.
+
+And here’s the uncomfortable truth:
+Most AI initiatives don’t stall because the model wasn’t good enough.
+They stall because execution lift was underestimated up front.
+
+We scoped for a demo.
+But the business needed an operating system that
+supported real world scenarios.
+
+That’s the shift.
+
+If we want AI to move from pilot to platform,
+we have to design for governance, orchestration, and control from day one.
+
+Otherwise, we build something impressive
+that no one is comfortable turning on.
+
+--I'm going to introduce someone to you all later on who's
+the best in the business in this regard, and you ought to be
+consulting her often.--
+
+So, this is where the conversation changes.
+
+Because once AI moves from “show me”
+to “run this” — everything gets real.
+
+
+SLIDE 9
+TRADITIONAL ML IS THE ECONOMIC ENGINE
+...predictive intelligence compounds
+
+Now, I just said something uncomfortable.
+
+Pilots don’t stall because the model wasn’t impressive.
+They stall because we underestimated execution.
+
+So let’s be clear about something.
+The systems that often scale in enterprises
+are not the flashiest ones.
+
+They’re the ones that compound.
+
+And traditional machine learning
+is oftentimes the compounding engine of enterprise AI:
+ -Forecasting.
+ -Optimization.
+ -Fraud detection.
+ -Risk scoring.
+
+These aren’t demos.
+They’re embedded in the economical fabric of the business.
+
+They run daily.
+They influence margin.
+They reduce loss.
+They improve throughput.
+
+They compound.
+
+Generative AI impresses, absolutely.
+..but Predictive ML compounds.
+
+And here’s why this matters:
+If predictive intelligence is the economic engine…
+
+Then the next question is:
+ -How do we operationalize it?
+ -How do we move it from insight to execution?
+
+That’s where the real shift begins.
+
+
+SLIDE 10
+THE AGE OF TOOLIFICATION
+...models are becoming interchangeable. Action is becoming standardized.
+
+If predictive ML is the engine…
+toolification is the transmission.
+
+An engine generates power.
+But without a transmission,
+that power doesn’t move the vehicle.
+
+For years, we’ve had powerful predictive engines.
+Traditional machine learning Models.
+But they required a human to convert that insight into action.
+
+Toolification changes that.
+
+We’ve entered the age
+where AI systems don’t just produce intelligence,
+they interact with the systems around them.
+
+You’ll hear terms like MCP and A2A. 
+Model Context Protocol. Agent to Agent Protocol. 
+You don’t need to memorize the acronyms. 
+Here’s what matters: these are the standards that let AI systems call tools safely and predictably.
+
+Now, when I say tools, I mean this very simply.
+Tools are the systems AI can interact with:
+ -CRM systems.
+ -ERP systems.
+ -Data warehouses.
+ -Ticketing systems.
+ -Inventory systems.
+ -APIs.
+
+If an LLM can only answer questions, it’s limited.
+If it can call tools — it can act.
+
+And once action becomes standardized,
+orchestration becomes the advantage.
+
+And this is where my friend Gonzo makes a great point.
+
+SLIDE 11
+INTELLIGENCE WITHOUT TOOLS IS THEATER
+...llm's can reason, they cannot act.
+
+David Gonzalez —
+one of my closest mentors —
+has spent years operationalizing machine learning
+in real production systems.
+
+He said something that stuck with me:
+
+“The degree to which we recapitulate software engineering 
+principles into ML development often dictates the scale 
+and success of our models.”
+
+In other words:
+If your AI doesn’t resemble software engineering,
+it won’t scale like software engineering.
+
+And what does software engineering look like?...
+ -Version control
+ -CI/CD
+ -Access controls
+ -Audit logs
+ -Testing
+ -Clear ownership
+
+When models sit in notebooks or isolated demo's
+discipline is optional.
+
+The moment they call tools,
+write to systems,
+trigger workflows —
+
+they stop being experiments.
+
+They become production systems.
+
+And production systems carry responsibility.
+
+
+SLIDE 12
+WHAT HAPPENS WHEN AI ACTUALLY TAKES ACTION?
+...the real enterprise conversation starts here.
+
+Now, we just crossed a line, didn't we?.
+
+When AI suggests —
+a human absorbs the risk.
+
+When AI executes —
+the business absorbs the risk.
+
+That’s the shift.
+
+If an AI agent updates pricing incorrectly —
+that’s margin.
+
+If it flags the wrong fraud transaction —
+that’s customer trust.
+
+If it exposes restricted data —
+that’s compliance exposure.
+
+So the question changes.
+
+It’s no longer:
+
+“Is it impressive?”
+
+It becomes:
+ -"Who approved it?"
+ -"Who owns it?"
+ -"Who audits it?"
+ -"Who shuts it off?"
+
+That’s not a model question.
+
+That’s a control question.
+
+
+SLIDE 13
+THE ENTERPRISE CONTROL PROBLEM
+...toolification introduces a governance mandate
+
+So when AI becomes operational,
+control is not optional.
+
+Control means:
+ -Explicit tool boundaries
+ -Role-based enforcement
+ -Dataset-level security
+ -Full activity logging
+ -Human-in-the-loop checkpoints
+
+Not as features.
+
+As prerequisites.
+
+Enterprises don’t reject AI because it isn’t smart enough.
+
+They reject AI because they can’t control it at scale.
+
+And here’s the hard truth:
+The more capable the AI becomes,
+the more dangerous it is without architecture.
+
+Power without control is volatility.
+
+Architecture makes power usable.
+
+And not every platform is built for that.
+
+
+SLIDE 14
+DOMO'S STRATEGIC POSITION
+...orchestration > model ownership
+
+So the real question becomes:
+
+Who is built to handle governed execution of AI at scale?
+
+Because once AI becomes operational,
+you need a platform that:
+ -Runs inside the customer’s stack
+ -Enforces governance across every layer
+ -Logs every action
+ -Scales without re-architecture
+
+And here’s the honest truth:
+Most companies out there showing AI demos right now…
+cannot safely execute what they just showed you.
+
+That gap — between demo and execution —
+is the market opportunity for us.
+
+Here's where this becomes very real for all of you.
+This is where we should be confident.
+
+Domo is not a model company.
+Rather, we bring some extremely unique
+and compelling capabilities to the table.
+
+Architecture: We Run Inside Your Stack
+
+Comprehensive Integration Capabilities
+ -Ingestion and transformation orchestrated with scheduling, triggers, and lineage
+ 
+Governance Enforced Across Every Layer
+ -Role-based and row-level security
+ -Dataset-level controls
+ -End-to-end transparency
+ -Pipeline audit logs
+ -Sandbox-to-prod promotion
+ -Human-in-the-loop approvals for agents
+
+When an AI agent runs:
+ -We know what data it accessed
+ -What model was used
+ -What action was taken
+ -Who approved it
+
+That’s enterprise AI.
+
+Built-In Security
+ -SSO & enterprise authentication
+ -Model abstraction with no direct endpoint exposure
+ -Controlled prompt orchestration
+ -Full activity logging
+
+Scalability. Being able to go from Prototype to Production efficiently. 
+ -High-volume ingestion
+ -Warehouse-optimized execution
+ -Thousands of concurrent users
+ -Embedded AI at scale
+ -Multi-model orchestration without re-architecture
+
+Now we're talking. 
+This is governed, production-grade execution.
+
+And the good news is.. 
+This is not theoretical.
+This is sellable today.
+
+If any of you are going into a meeting
+and only talking about AI chat…
+you're leaving 70% of the opportunity on the table.
+
+The opportunity is the governed execution layer
+elegantly assimilated into the customer's data stack.
+
+That's what we sell.
+
+
+SLIDE 15
+WHAT TO LOOK FOR
+...if its still manual, there may be an opportunity
+
+Alright, you're probably saying "I've got it Cassidy 
+...I know what we're selling"
+Now let's discuss how to sell it.
+
+Here's the question that matters most in the field:
+
+Where is the customer still doing work by hand…
+or reacting too late?
+
+If the process is:
+ -manual
+ -decisions are reactive,
+ -or a process is a known bottleneck —
+
+That's the opportunity. 
+
+And the good news is you don't need to be
+a data scientist or machine learning engineer to find it.
+
+You just need to be perpetually curious. 
+
+Ask simple questions like:
+ -What processes are most critical to the business?
+ -What decisions change if we know the likely 
+ outcomes sooner?
+ -Where should humans stay in the loop?
+ -Is there data to support it? 
+ -Any unsuccessful AI related pilots recently? 
+
+Remember, customers buy solutions to their problems. 
+So we meet them where they are, gain a deep
+understanding of their most critical problems,
+solve and evolve from there. 
+
+That's how you sell execution — not features.
+
+
+SLIDE 16
+THE ARCHITECTURE THAT SURVIVES
+...we don't sell features, we shape execution
+
+Alright.
+Deep breath.
+We're coming up for air.
+
+If you're walking out of here thinking,
+"We should sell more AI features"…
+you've missed the point.
+
+AI is not a feature.
+It's not a button.
+..a plugin.
+..a chatbot with a cooler name.
+
+It's an operating layer.
+
+And operating layers don't win because they're flashy.
+They win because they control execution.
+
+And for you all...
+You don't have to wait 18 months.
+Customers are ready now.
+
+They already have Snowflake.
+
+They already have Databricks.
+
+They already have fragmented systems.
+
+In many cases they already have active AI aspirations.
+
+And in all cases, they want to learn more about
+how to use AI. 
+
+What they don't have:
+ -Governed orchestration.
+ -Unified execution.
+ -Fully integrated security. 
+ -Embedded AI architecture inside the most
+  critical business workflows.
+
+And that is what we provide — today.
+
+So, next week when you're back to your desk.
+
+Start asking..
+ -"How are you operationalizing your AI pilots?"
+ -"How are you governing tool-calling agents?"
+ -"Who owns AI execution in your architecture?"
+ -"Is your AI embedded inside the very ribs of the business — 
+ or sitting next to them as a mere experiment?"
+
+We've moved far beyond the land of science experiments
+with AI.
+
+We're now discussing real world operating layers that our
+customers can use to drive the most critical day to day 
+functions of their organizations.
+
+And we're down for it. 
+
+
+--NOW INTRODUCE VISHAKHA--
+
+Now, I think we've discussed enough theory for today.
+
+It's now my privilege to bring someone out, who's 
+
+been there and done that more than most in the industry
+
+when it comes to deploying AI systems into our customers' businesses. 
+
+
+I had the pleasure of working with this person
+
+years ago as a Data Science practice lead and I 
+
+can attest from personal experience that she is 
+
+a rare breed. She's an absolute rockstar in the world
+
+of data science, machine learning and AI..
+
+...and she's also one of the nicest people you'll 
+ever meet. 
+
+Welcome Vishakha Shenoy! 
